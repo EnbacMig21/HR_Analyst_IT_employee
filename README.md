@@ -12,8 +12,7 @@ Quá trình phân tích bao gồm các bước dưới đây, người đọc c�
    - [Phát hiện 1: Khai phá thị trường nhân tài theo châu lục](./analysis/README.md#phát-hiện-1-khai-phá-thị-trường-nhân-tài-theo-châu-lục)
    - [Phát hiện 2: Bẫy số lượng kỹ năng và nghịch lý chi phí với học vị cao](./analysis/README.md#phát-hiện-2-bẫy-số-lượng-kỹ-năng-và-nghịch-lý-chi-phí-với-học-vị-cao)
    - [Phát hiện 3: Thực trạng sức khỏe tinh thần trong đội ngũ nhân sự IT](./analysis/README.md#phát-hiện-3-thực-trạng-sức-khỏe-tinh-thần-trong-đội-ngũ-nhân-sự-it)
-4. [Dashboard trực quan hóa Power BI](./analysis/pbi-visualization/README.md)
-5. [Báo cáo tổng hợp và slide trình bày](./report/README.md)
+4. [Báo cáo tổng hợp và slide trình bày](./report/README.md)
 
 Trong file `README.md` này sẽ giải thích bối cảnh, mục đích phân tích, thứ tự đọc các thư mục và công nghệ sử dụng.
 
@@ -59,18 +58,16 @@ Mỗi thư mục đều có kèm một file `README.md` riêng nên được đ�
 
 1. Thư mục [`processing-raw-data/`](./processing-raw-data/README.md): Trình bày nguồn dữ liệu gốc (`origin-data/stackoverflow_full.csv`, 73.462 bản ghi), quy tắc loại bỏ bản ghi bất hợp lý, phân nhóm 172 quốc gia vào 5 châu lục, notebook xử lý (`processed/hr_analysis.ipynb`) và bảng dữ liệu sạch (`processed/clean_data.csv`, 72.874 bản ghi).
 2. Thư mục [`analysis/`](./analysis/README.md): Chứa toàn bộ phần kể chuyện qua dữ liệu, 21 biểu đồ trực quan (`figures/`) và các đề xuất hành động gắn trực tiếp với 3 nhóm phát hiện lớn.
-3. Thư mục [`analysis/pbi-visualization/`](./analysis/pbi-visualization/README.md): Chứa file báo cáo động Power BI (`hr_analytics_dashboard.pbix`) cho phép tương tác và lọc theo từng chiều dữ liệu.
-4. Thư mục [`report/`](./report/README.md): Lưu trữ 2 báo cáo PDF hoàn chỉnh và 4 bộ slide trình bày cho từng chuyên đề phân tích.
+3. Thư mục [`report/`](./report/README.md): Lưu trữ 2 báo cáo PDF hoàn chỉnh và 4 bộ slide trình bày cho từng chuyên đề phân tích.
 
 ### Công nghệ sử dụng
 - Excel và CSV: lưu trữ, rà soát sơ bộ và kiểm tra chất lượng dữ liệu đầu vào.
 - Python (Pandas, NumPy, Matplotlib, Seaborn): làm sạch dữ liệu, chuẩn hóa phân vùng châu lục, phân tích khám phá và trực quan hóa toàn bộ 21 biểu đồ.
-- Power BI: xây dựng dashboard động hỗ trợ theo dõi trực quan và tương tác đa chiều.
 
 ## Lời kết
 Dự án này là kết quả của quá trình tự nghiên cứu và niềm đam mê ứng dụng tư duy dữ liệu và thống kê vào các bài toán nhân sự thực tế của em. Với tư cách là một sinh viên chuyên ngành Toán - Tin tại Trường Đại học Khoa học Tự nhiên - ĐHQGHN, em tin rằng mọi vấn đề phức tạp trong vận hành và quản trị nhân lực đều có thể được nhìn rõ và tối ưu hóa thông qua dữ liệu.
 
-Dù đây là những bước đi đầu tiên trên hành trình phân tích dữ liệu, dự án đã giúp em rèn luyện tư duy phản biện, kỹ năng xử lý dữ liệu bằng Python, trực quan hóa bằng Power BI và khả năng chuyển hóa con số thành các đề xuất nghiệp vụ thực tế. Em rất mong nhận được những ý kiến đóng góp từ các anh chị và các bạn độc giả để bài phân tích ngày càng hoàn thiện hơn.
+Dù đây là những bước đi đầu tiên trên hành trình phân tích dữ liệu, dự án đã giúp em rèn luyện tư duy phản biện, kỹ năng xử lý và trực quan hóa dữ liệu bằng Python cũng như khả năng chuyển hóa con số thành các đề xuất nghiệp vụ thực tế. Em rất mong nhận được những ý kiến đóng góp từ các anh chị và các bạn độc giả để bài phân tích ngày càng hoàn thiện hơn.
 
 Em xin chân thành cảm ơn mọi người đã dành thời gian theo dõi dự án này.
 

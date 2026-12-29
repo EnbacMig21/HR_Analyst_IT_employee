@@ -1,6 +1,6 @@
 # Phân tích dữ liệu, kể chuyện và đề xuất hành động
 
-Thư mục này tổng hợp toàn bộ 21 biểu đồ phân tích trong [`figures/`](./figures/), file dashboard động trong [`pbi-visualization/`](./pbi-visualization/README.md) cùng phần phân tích chuyên sâu và đề xuất giải pháp cho ba vấn đề cốt lõi của bài toán nhân sự công nghệ.
+Thư mục này tổng hợp toàn bộ 21 biểu đồ phân tích trong [`figures/`](./figures/) cùng phần phân tích chuyên sâu và đề xuất giải pháp cho ba vấn đề cốt lõi của bài toán nhân sự công nghệ.
 
 ## Danh mục nội dung
 - [Bối cảnh và định nghĩa chỉ số](#bối-cảnh-và-định-nghĩa-chỉ-số)

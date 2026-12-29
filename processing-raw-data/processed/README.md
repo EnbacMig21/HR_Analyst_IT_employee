@@ -1,6 +1,6 @@
 # Dữ liệu đã làm sạch và notebook xử lý
 
-Thư mục này chứa mã nguồn Python làm sạch, phân tích khám phá và bảng dữ liệu đầu ra phục vụ trực quan hóa trên Python và Power BI.
+Thư mục này chứa mã nguồn Python làm sạch, phân tích khám phá và bảng dữ liệu đầu ra phục vụ phân tích và trực quan hóa trên Python.
 
 ## Danh sách các tệp
 1. [`hr_analysis.ipynb`](./hr_analysis.ipynb): Notebook Python gồm toàn bộ các bước đọc dữ liệu gốc, loại bỏ bản ghi sai logic, chuẩn hóa tên cột, phân nhóm quốc gia theo 5 châu lục, tính toán các chỉ số phân tích và xuất toàn bộ hệ thống biểu đồ.
