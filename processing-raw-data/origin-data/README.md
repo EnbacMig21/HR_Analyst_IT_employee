@@ -1,40 +1,35 @@
-# Tổng quan dữ liệu đầu vào. 
-Đây là bộ dữ liệu gồm thông tin của hơn 70.000 ứng viên của một công ty công nghệ với quy mô toàn cầu.
-Tổng quan bộ dữ liệu gốc như sau:
-| Chỉ tiêu     	| Giá trị|
-|--------------	|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------	|
-| Số bản ghi        	| 73.426 |
-| Số trường dữ liệu     	| 15  |
-| Được tuyển (Employed = 1)   	| 39.392    |
-| Không được tuyển (Employed = 0)	| 34.070   |
+# Tổng quan dữ liệu đầu vào
 
-### Đặc điểm dữ liệu
-Các trường dữ liệu có thể được chia thành các nhóm thông tin gồm thông tin cá nhân, trình độ học vấn và tình trạng việc làm, kinh nghiệm lập trình, mức lương, kỹ năng máy tính, và biến mục tiêu Employed.
+Đây là bộ dữ liệu gồm thông tin của 73.462 ứng viên ngành công nghệ thông tin với quy mô toàn cầu.
 
-Trong đó, Employed là biến mục tiêu được sử dụng để phân biệt ứng viên đã được tuyển dụng và ứng viên chưa được tuyển dụng. Các trường YearsCode, YearsCodePro, PreviousSalary và ComputerSkills cung cấp các thông tin định lượng phục vụ quá trình phân tích; trong khi EdLevel, Gender, MainBranch và Employment cung cấp các chiều phân loại ứng viên.
+| Chỉ tiêu | Giá trị |
+| :--- | :--- |
+| Số bản ghi | 73.462 |
+| Số trường dữ liệu | 15 |
+| Được tuyển (`Employed = 1`) | 39.392 (53,62%) |
+| Không được tuyển (`Employed = 0`) | 34.070 (46,38%) |
 
-## Hồ sơ chi tiết các ứng viên của công ty công nghệ: [stackoverflow_full.csv](https://github.com/EnbacMig21/HR_Analyst_IT_employee/blob/main/processing-raw-data/origin-data/stackoverflow_full.csv)
-| Tên cột      	| Ý nghĩa | Type |
-|--------------	|-------------------------------------------------------------------------------	|--------------	|
-| ID        	| ID của ứng viên | Integer  |
-| Age        	| Tuổi của ứng viên (<35 or >35) | String  |
-| Accessibility | Có bị khiếm khuyết hay không ? | Boolean  |
-| Edlevel        	| Trình độ học vấn | String  |
-| Employment        	| Tình trạng việc làm tại thời điểm hiện tại | Boolean  |
-| Gender        	| Giới tính của ứng viên | String  |
-| MentalHealth        	| Có gặp vấn đề về sức khỏe tâm thần hay không ? | Boolean  |
-| MainBranch        	| Phân loại Developer hoặc Not Developer | String  |
-| YearsCode        	| Số năm đã lập trình | Integer  |
-| YearsCodePro        	| Số năm đã lập trình chuyên nghiệp | Integer  |
-| YearsCode        	| Số năm đã lập trình | Integer  |
-| Previous Salary        	| Mức lương công việc trước đây | Integer  |
-| Country        	| Quốc gia | String  |
-| HaveWorkedWith        	| Ngôn ngữ, công cụ đã từng làm việc  | String  |
-| Computer Skills        	| Số lượng kỹ năng | Integer  |
-| Employed        	| Được tuyển hay bị loại | Boolean  |
+## Đặc điểm dữ liệu
+Các trường dữ liệu được chia thành các nhóm gồm thông tin cá nhân, trình độ học vấn và tình trạng việc làm, kinh nghiệm lập trình, mức lương, kỹ năng máy tính và biến mục tiêu `Employed`.
 
+Trong đó, `Employed` là biến mục tiêu phân biệt ứng viên đã trúng tuyển và ứng viên không trúng tuyển. Các trường `YearsCode`, `YearsCodePro`, `PreviousSalary` và `ComputerSkills` cung cấp thông tin định lượng phục vụ phân tích; trong khi `EdLevel`, `Gender`, `MainBranch`, `Age`, `Country` và `MentalHealth` cung cấp các chiều phân loại ứng viên.
 
+## Hồ sơ chi tiết các ứng viên: [stackoverflow_full.csv](./stackoverflow_full.csv)
 
-
-
-
+| Tên cột | Ý nghĩa | Kiểu dữ liệu |
+| :--- | :--- | :--- |
+| `Unnamed: 0` (ID) | Mã định danh ứng viên | Số nguyên |
+| `Age` | Nhóm tuổi của ứng viên (`<35` hoặc `>35`) | Chuỗi |
+| `Accessibility` | Có gặp khó khăn về tiếp cận / khiếm khuyết hay không | Nhị phân |
+| `EdLevel` | Trình độ học vấn | Chuỗi |
+| `Employment` | Tình trạng đang có việc làm tại thời điểm khảo sát | Nhị phân |
+| `Gender` | Giới tính của ứng viên (`Man`, `Woman`, `NonBinary`) | Chuỗi |
+| `MentalHealth` | Có gặp vấn đề về sức khỏe tinh thần hay không | Nhị phân |
+| `MainBranch` | Phân loại nhóm nghề (`Dev` hoặc `NotDev`) | Chuỗi |
+| `YearsCode` | Tổng số năm đã lập trình | Số nguyên |
+| `YearsCodePro` | Số năm lập trình trong môi trường chuyên nghiệp | Số nguyên |
+| `Country` | Quốc gia cư trú | Chuỗi |
+| `PreviousSalary` | Mức lương ở công việc trước đây (USD/năm) | Số thực |
+| `HaveWorkedWith` | Danh sách ngôn ngữ, công cụ đã từng làm việc | Chuỗi |
+| `ComputerSkills` | Tổng số lượng kỹ năng máy tính ứng viên sở hữu | Số nguyên |
+| `Employed` | Kết quả tuyển dụng (`1`: được tuyển, `0`: không được tuyển) | Nhị phân |
